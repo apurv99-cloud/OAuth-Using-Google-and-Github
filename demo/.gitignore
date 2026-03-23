@@ -1,0 +1,5 @@
+
+# Sensitive files (DO NOT PUSH)
+application.properties
+text.txt
+.env
